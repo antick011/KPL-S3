@@ -112,14 +112,14 @@ function stopSlider() {
   }
   document.getElementById('startSliderBtn').disabled = false;
 
-  // Final selection follows JSON order: pick playersData[nextIndex]
+  // Final selection is completely random (no order)
   if (!playersData || playersData.length === 0) {
     alert('Player pool is empty.');
     return;
   }
 
-  const player = playersData[nextIndex % playersData.length];
-  nextIndex = (nextIndex + 1) % playersData.length;
+  const rand = Math.floor(Math.random() * playersData.length);
+  const player = playersData[rand];
 
   // set as current player (so bidding/unsold/sold applies)
   currentPlayer = player;
