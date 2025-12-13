@@ -11,7 +11,7 @@ window.onload = () => {
     'Hydrabad Hunters': 'assets/logos/srh.png',
     'Rajasthan Rockets': 'assets/logos/gt.png',
     'Delhi Dragons': 'assets/logos/dc.png',
-    'Punjuab Pirates': 'assets/logos/pbks.png'
+    'Punjab Pirates': 'assets/logos/pbks.png'
   };
 
   const tabsContainer = document.getElementById('teamTabs');

@@ -136,6 +136,7 @@ function getNextBidAmount() {
   // - current bid < 500 : +20
   // - 500 <= current bid < 1000 : +50
   // - current bid >= 1000 : +100
+  if (currentBid < 100) return currentBid + 10;
   if (currentBid < 500) return currentBid + 20;
   if (currentBid < 1000) return currentBid + 50;
   return currentBid + 100;
